@@ -47,5 +47,9 @@ curl -X POST "http://localhost:9200/_snapshot/hcrepo/$SNAP/_restore?wait_for_com
 
 #### Verify the restore:
 
+```
+
 curl -s "http://localhost:9200/hc-patients-copy/_count?pretty"
 curl -s "http://localhost:9200/hc-patients-copy/_search?q=*&size=1&pretty"
+
+```
