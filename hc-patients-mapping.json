@@ -1,0 +1,56 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "patient_id": {
+        "type": "keyword"
+      },
+      "name": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          }
+        }
+      },
+      "given": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          }
+        }
+      },
+      "family": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          }
+        }
+      },
+      "gender": {
+        "type": "keyword"
+      },
+      "birthDate": {
+        "type": "date",
+        "format": "strict_date"
+      },
+      "address.city": {
+        "type": "keyword"
+      },
+      "address.state": {
+        "type": "keyword"
+      },
+      "address.country": {
+        "type": "keyword"
+      },
+      "address.postalCode": {
+        "type": "keyword"
+      }
+    }
+  }
+}

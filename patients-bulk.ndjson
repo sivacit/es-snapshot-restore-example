@@ -1,0 +1,4 @@
+{"index": {"_index": "hc-patients", "_id": "pat-0001"}}
+{"patient_id":"pat-0001","name":"John Doe","given":"John","family":"Doe","gender":"male","birthDate":"1980-04-15","address":{"city":"Coimbatore","state":"TN","country":"IN","postalCode":"641001"}}
+{"index": {"_index": "hc-patients", "_id": "pat-0002"}}
+{"patient_id":"pat-0002","name":"Anita Sharma","given":"Anita","family":"Sharma","gender":"female","birthDate":"1992-11-02","address":{"city":"Hyderabad","state":"TS","country":"IN","postalCode":"500001"}}

@@ -1,0 +1,40 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "observation_id": {
+        "type": "keyword"
+      },
+      "patient_id": {
+        "type": "keyword"
+      },
+      "encounter_id": {
+        "type": "keyword"
+      },
+      "code": {
+        "type": "keyword"
+      },
+      "display": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          }
+        }
+      },
+      "value": {
+        "type": "double"
+      },
+      "unit": {
+        "type": "keyword"
+      },
+      "effectiveDateTime": {
+        "type": "date",
+        "format": "strict_date_time"
+      }
+    }
+  }
+}

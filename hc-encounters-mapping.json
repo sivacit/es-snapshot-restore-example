@@ -1,0 +1,38 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "encounter_id": {
+        "type": "keyword"
+      },
+      "patient_id": {
+        "type": "keyword"
+      },
+      "class": {
+        "type": "keyword"
+      },
+      "type": {
+        "type": "keyword"
+      },
+      "reason": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          }
+        }
+      },
+      "period.start": {
+        "type": "date",
+        "format": "strict_date_time"
+      },
+      "period.end": {
+        "type": "date",
+        "format": "strict_date_time"
+      }
+    }
+  }
+}

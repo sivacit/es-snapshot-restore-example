@@ -1,0 +1,6 @@
+{"index": {"_index": "hc-encounters", "_id": "enc-1001"}}
+{"encounter_id":"enc-1001","patient_id":"pat-0001","class":"outpatient","type":"primary-care","reason":"Annual physical exam","period":{"start":"2024-12-05T09:00:00Z","end":"2024-12-05T09:30:00Z"}}
+{"index": {"_index": "hc-encounters", "_id": "enc-1002"}}
+{"encounter_id":"enc-1002","patient_id":"pat-0001","class":"outpatient","type":"follow-up","reason":"Hypertension follow-up","period":{"start":"2025-01-20T10:00:00Z","end":"2025-01-20T10:20:00Z"}}
+{"index": {"_index": "hc-encounters", "_id": "enc-2001"}}
+{"encounter_id":"enc-2001","patient_id":"pat-0002","class":"emergency","type":"er","reason":"Acute bronchitis","period":{"start":"2025-02-11T18:20:00Z","end":"2025-02-11T20:10:00Z"}}

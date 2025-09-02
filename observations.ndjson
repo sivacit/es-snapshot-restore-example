@@ -1,0 +1,9 @@
+{"observation_id":"obs-1","patient_id":"pat-0001","encounter_id":"enc-1001","code":"8480-6","display":"Systolic blood pressure","value":122.0,"unit":"mmHg","effectiveDateTime":"2024-12-05T09:10:00Z"}
+{"observation_id":"obs-2","patient_id":"pat-0001","encounter_id":"enc-1001","code":"8462-4","display":"Diastolic blood pressure","value":78.0,"unit":"mmHg","effectiveDateTime":"2024-12-05T09:10:00Z"}
+{"observation_id":"obs-3","patient_id":"pat-0001","encounter_id":"enc-1001","code":"8302-2","display":"Body height","value":176.5,"unit":"cm","effectiveDateTime":"2024-12-05T09:12:00Z"}
+{"observation_id":"obs-4","patient_id":"pat-0001","encounter_id":"enc-1001","code":"29463-7","display":"Body weight","value":78.2,"unit":"kg","effectiveDateTime":"2024-12-05T09:12:00Z"}
+{"observation_id":"obs-5","patient_id":"pat-0001","encounter_id":"enc-1002","code":"8480-6","display":"Systolic blood pressure","value":130.0,"unit":"mmHg","effectiveDateTime":"2025-01-20T10:05:00Z"}
+{"observation_id":"obs-6","patient_id":"pat-0001","encounter_id":"enc-1002","code":"8462-4","display":"Diastolic blood pressure","value":85.0,"unit":"mmHg","effectiveDateTime":"2025-01-20T10:05:00Z"}
+{"observation_id":"obs-7","patient_id":"pat-0002","encounter_id":"enc-2001","code":"8867-4","display":"Heart rate","value":102.0,"unit":"beats/min","effectiveDateTime":"2025-02-11T18:25:00Z"}
+{"observation_id":"obs-8","patient_id":"pat-0002","encounter_id":"enc-2001","code":"9279-1","display":"Respiratory rate","value":22.0,"unit":"breaths/min","effectiveDateTime":"2025-02-11T18:25:00Z"}
+{"observation_id":"obs-9","patient_id":"pat-0002","encounter_id":"enc-2001","code":"8310-5","display":"Body temperature","value":38.1,"unit":"\u00b0C","effectiveDateTime":"2025-02-11T18:25:00Z"}
